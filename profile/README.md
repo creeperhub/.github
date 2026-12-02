@@ -1,4 +1,4 @@
- [![Welcome to CreeperHUB](https://raw.githubusercontent.com/creeperhub/.github/refs/heads/main/profile/bannerV1.png)](https://creeperhub.com)
+[![Welcome to CreeperHUB](https://raw.githubusercontent.com/creeperhub/.github/refs/heads/main/profile/bannerV1.png)](https://creeperhub.com)
 # What's [`CreeperHUB?`](https://creeperhub.net)  
 CreeperHUB started as the Hub (as the name suggests) of all projects related to [**`@giocoliere`**](https://github.com/giocoliere). <br>
 Each one is labeled with this badge: [![CreeperHUB badge](https://custom-icon-badges.demolab.com/badge/powered_by-CreeperHUB-white.svg?logo=creeperhub&logoColor=white)](https://creeperhub.com)
@@ -16,8 +16,8 @@ Each one is labeled with this badge: [![CreeperHUB badge](https://custom-icon-ba
 ⚙️[`CreeperHUB.net`](https://creeperhub.net) (2nd domain, hosts the website) [🪦: Sep 9, 2027]<br>
 🟢[`Tinyy.dev`](http://tinyy.dev/) (Short domain for CreeperHUB/CREATIVITATIS) [🪦: Jun 28, 2027] <br>
 🟢[`CREATIVITATIS`](https://creativitatis.dev) ("Creativity at its best" 👀) [🪦: Aug 10, 2027] <br>
-⚙️[`CREATIVITATIS BLOG`](https://blog.creativitatis.dev) (CREATIVITATIS Blogs) [🪦: Nov 22, 2026] <br>
-⚙️[`CREATIVITATIS STUDIO`](https://studio.creativitatis.dev) (CREATIVITATIS, the game studio) [🪦: Aug 17, 2027] <br>
+⚙️[`CREATIVITATIS BLOG`](https://blog.creativitatis.dev) (CREATIVITATIS Blogs) [🪦: Aug 10, 2027] <br>
+⚙️[`CREATIVITATIS STUDIO`](https://studio.creativitatis.dev) (CREATIVITATIS, the gaming "studio") [🪦: Aug 10, 2027] <br>
 
 -------------------------------------------
 ## [/creepersbs](https://creeperhub.net/creepersbs) • [@creepersbs](https://github.com/creepersbs)
