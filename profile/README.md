@@ -10,7 +10,7 @@ Each one is labeled with this badge: [![CreeperHUB badge](https://custom-icon-ba
 >This Domain List is outdated, until a good replacement is found for the main README.md file of this GitHub profile you can check out the official [**`CreeperHUB Domain Registry`**](https://creeperhub.net/domains) for the updated list of active domains and subdomains.
 
 ------------------------------------------
-## [/creeperhub](https://creeperhub.net/creeperhub) • [@creeperhub](https://github.com/creeperhub)
+## [/creeperhub](https://creeperhub.net/creeperhub) • [@creeperhub](https://github.com/creeperhub) -> [/creativitatis](https://creeperhub.net/creativitatis) • [@creativitatis](https://github.com/creativitatis)
 
 🟢[`CreeperHUB.com`](https://creeperhub.com) (main domain) [🪦: Sep 21, 2027]<br>
 ⚙️[`CreeperHUB.net`](https://creeperhub.net) (2nd domain, hosts the website) [🪦: Sep 9, 2027]<br>
